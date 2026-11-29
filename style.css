@@ -14,3 +14,11 @@ button {
     color: #000000;
     font-family: "Jaro", sans-serif;
 }
+
+.passo {
+    display: none;
+}
+
+.passo.ativo {
+    display:block;
+}
